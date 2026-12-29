@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs & local environment
+*.log
+.env
+.env.*
+cloudflared-config.yml
+.DS_Store
+Thumbs.db
